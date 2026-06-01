@@ -82,13 +82,20 @@ export default function DawnwalkerPage() {
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ delay: 0.7, duration: 0.5 }}
-            className="mb-8 px-6 py-3 border border-red-900/50 bg-red-950/30 rounded-2xl backdrop-blur-sm shadow-[0_0_20px_rgba(220,38,38,0.15)]"
+            className="mb-8 px-6 py-4 border border-red-900/50 bg-red-950/30 rounded-2xl backdrop-blur-sm shadow-[0_0_20px_rgba(220,38,38,0.15)] flex flex-col items-center"
           >
             <p className="text-xs md:text-sm text-slate-400 uppercase tracking-[0.2em] font-semibold mb-1">
               A Special Gift For
             </p>
-            <p className="text-xl md:text-3xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-red-400 to-orange-500 drop-shadow-md">
+            <p className="text-xl md:text-3xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-red-400 to-orange-500 drop-shadow-md mb-2 text-center">
               ASSIMPAH ROZALES, aka Comrade Roza
+            </p>
+            <div className="w-3/4 h-px bg-gradient-to-r from-transparent via-red-500/50 to-transparent my-3" />
+            <p className="text-xl md:text-2xl font-bold text-white mb-1 text-center">
+              joyeux anniversaire ROZALES 🎉
+            </p>
+            <p className="text-sm md:text-base text-slate-300 text-center font-medium italic">
+            Toute la team a pensé à toi et espère que ce jeu te fera plaisir.
             </p>
           </motion.div>
           <p className="max-w-2xl text-lg md:text-xl text-slate-400 font-light">
